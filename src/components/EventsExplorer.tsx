@@ -175,8 +175,8 @@ export default function EventsExplorer({
             <div className="rounded-2xl border border-dashed border-slate-300 bg-white py-14 text-center">
               <p className="text-sm text-slate-600">
                 {locale === 'de'
-                  ? 'Keine besonderen Veranstaltungen in dieser Kategorie. Füge Termine im Admin Studio (/studio) hinzu.'
-                  : 'No special events scheduled in this category yet. Publish events in /studio to display them here.'}
+                  ? 'Keine besonderen Veranstaltungen in dieser Kategorie.'
+                  : 'No special events scheduled in this category yet. '}
               </p>
             </div>
           ) : (

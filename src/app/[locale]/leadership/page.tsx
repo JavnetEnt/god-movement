@@ -157,8 +157,8 @@ export default async function LeadershipPage({
             <div className="mt-8 rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
               <p className="text-sm text-slate-600">
                 {locale === 'de'
-                  ? 'Füge die Profile der Diakoninnen und Diakone im Admin Studio (/studio → Leadership & Deacon Board) hinzu, um sie hier anzuzeigen.'
-                  : 'Add the Deacon Board profiles in Sanity Studio (/studio → Leadership & Deacon Board) to display their photos and roles here.'}
+                  ? 'Füge die Profile der Diakoninnen und Diakone (Leadership & Deacon Board) hinzu, um sie hier anzuzeigen.'
+                  : 'Add the Deacon Board profilesto display their photos and roles here.'}
               </p>
             </div>
           ) : (
